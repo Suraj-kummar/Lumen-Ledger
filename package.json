@@ -1,14 +1,30 @@
 {
-  "name": "dpcs",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "lumen-ledger",
+  "version": "2.0.0",
+  "description": "Censorship-resistant decentralized complaint system with time-bound public escalation, RBAC, and IPFS proof-of-resolution.",
+  "main": "hardhat.config.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "clean": "hardhat clean",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:amoy": "hardhat run scripts/deploy.js --network amoy",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "solidity",
+    "hardhat",
+    "ethereum",
+    "ipfs",
+    "civic-tech",
+    "decentralized",
+    "transparency"
+  ],
+  "author": "Suraj Kumar",
+  "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^5.0.0",
