@@ -1,1 +1,15 @@
 node_modules
+artifacts
+cache
+coverage
+coverage.json
+typechain
+typechain-types
+.env
+.env.local
+frontend/node_modules
+frontend/dist
+frontend/.env.local
+frontend/src/config/deployed.json
+*.log
+.DS_Store
